@@ -1,0 +1,17 @@
+// Last updated: 30/12/2026, 11:46:07
+1class Solution {
+2    public int[] twoSum(int[] nums, int target) {
+3        int n=nums.length;
+4        int[] ans=new int[2];
+5        for(int i=0;i<n;i++){
+6            for(int j=i+1;j<n;j++){
+7                if(nums[i]+nums[j]==target){
+8                       ans[0]=i;
+9                       ans[1]=j;
+10                       return ans;
+11                }
+12            }
+13        }
+14        return ans;
+15    }
+16}
